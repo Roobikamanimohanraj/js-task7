@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multiplication table</title>
+  </head>
+  <body>
+    <h2>Multiplication tables</h2>
+    <input id="num" type="number" placeholder="Enter a Number" />
+    <button onclick="multiplication()">table</button>
+    <p id="result"></p>
+   
+  </body>
+  <script>
+    function multiplication() {
+      let table = "";
+      let num = document.getElementById("num").value;
+      for (let i = 1; i <= 10; i++) {
+        table += i + " x " + num + " = " + num * i + "<br>";
+
+        document.getElementById("result").innerHTML =
+          "Multiplication table is :" + "<br>" + table;
+      }
+    }
+  </script>
+</html>
